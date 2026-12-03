@@ -19,6 +19,28 @@ The application provides a graphical interface for managing parking activities a
 - Parking transaction and revenue tracking
 - Persistent local data storage
 
+## Application Screenshots
+
+### 1. Main Dashboard – Partially Occupied Parking
+![Main Dashboard](screenshots/Dashboard.png)
+
+### 2. Empty Parking Dashboard – All Slots Vacant
+![Empty Parking Dashboard](screenshots/empty%20parking%20dashboard.png)
+
+### 3. Active Tickets
+![Active Tickets](screenshots/Active%20tickets.png)
+
+### 4. Vehicle Entry
+![Vehicle Entry](screenshots/Vehicle%20entry.png)
+
+### 5. Vehicle Exit
+![Vehicle Exit](screenshots/Vehicle%20exit.png)
+
+### 6. Payment Successful
+![Payment Successful](screenshots/Payment%20Successful.png)
+
+### 7. Reports and Analytics
+![Reports and Analytics](screenshots/Reports%20and%20Analytics.png)
 ## Technology Stack
 
 | Component | Technology |
